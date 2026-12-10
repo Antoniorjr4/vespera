@@ -216,18 +216,18 @@
     "por_pais": [
       [
         "não identificado",
-        27144,
-        1162977536
-      ],
-      [
-        "Portugal/Europa",
-        1082,
-        87894272
+        9606,
+        703272834
       ],
       [
         "Brasil",
-        994,
-        78038049
+        18538,
+        537895033
+      ],
+      [
+        "Portugal/Europa",
+        1076,
+        87741990
       ]
     ],
     "por_provincia": [
@@ -427,6 +427,30 @@
         18538,
         537895033
       ]
+    ],
+    "por_origem_metadado": [
+      [
+        "não informada",
+        27144,
+        1162977536
+      ],
+      [
+        "Portugal/Europa",
+        1082,
+        87894272
+      ],
+      [
+        "Brasil",
+        994,
+        78038049
+      ]
     ]
+  },
+  "revisao": "WEB-002",
+  "definicoes": {
+    "por_pais": "Estimativa: Brasil equivale ao grupo Brasil do treino; fora dele, Portugal/Europa pelo metadado ou não identificado.",
+    "por_origem_metadado": "Origem baseada em fonte ou local/editora do catálogo, sem inferência pelo título.",
+    "por_provincia": "Província mencionada, estimada por regras; não implica local de publicação. Categoria não identificada calculada por diferença.",
+    "por_grupo_treino": "Grupo Brasil recebe peso 3× de amostragem; não equivale à proporção efetivamente amostrada."
   }
 }
